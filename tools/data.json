@@ -1,32 +1,32 @@
 {
-  "commits": 967,
-  "prs": 43,
+  "commits": 973,
+  "prs": 44,
   "repos": 26,
   "since": 2014,
   "langs": [
     {
       "name": "Python",
-      "pct": 51.3
+      "pct": 51.8
     },
     {
       "name": "HTML",
-      "pct": 29.1
+      "pct": 28.8
     },
     {
       "name": "TypeScript",
-      "pct": 10.2
+      "pct": 10.1
     },
     {
       "name": "Java",
-      "pct": 4.0
+      "pct": 3.9
     },
     {
       "name": "JavaScript",
-      "pct": 2.9
+      "pct": 2.8
     },
     {
       "name": "CSS",
-      "pct": 1.4
+      "pct": 1.3
     }
   ]
 }
