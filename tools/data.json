@@ -1,6 +1,6 @@
 {
-  "commits": 1117,
-  "prs": 44,
+  "commits": 1125,
+  "prs": 45,
   "repos": 26,
   "since": 2014,
   "langs": [
@@ -14,7 +14,7 @@
     },
     {
       "name": "TypeScript",
-      "pct": 10.1
+      "pct": 10.0
     },
     {
       "name": "Java",
